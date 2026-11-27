@@ -1,0 +1,83 @@
+1
+00:00:03,202 --> 00:00:07,273
+A seasoned woodshed shows which logs are dry and which have
+
+2
+00:00:07,273 --> 00:00:12,172
+heart-rot — Yule Log brings that same honesty to subscription renewals.
+
+3
+00:00:13,119 --> 00:00:16,889
+Each cut log end is a subscription account sized by
+
+4
+00:00:16,889 --> 00:00:20,289
+ARR, with growth rings for 24 months of usage.
+
+5
+00:00:21,100 --> 00:00:25,493
+Radial cracks mark the top two reason codes pulling a score down,
+
+6
+00:00:25,493 --> 00:00:29,750
+and a white chalk slash marks accounts renewing within 30 days.
+
+7
+00:00:30,558 --> 00:00:35,838
+Switching to ARR at risk highlights the intervene band in deep umber.
+
+8
+00:00:36,647 --> 00:00:41,397
+Clicking an urgent account in Today opens its exact additive scorecard breakdown.
+
+9
+00:00:42,209 --> 00:00:46,026
+In Rings, every account’s total equals the exact sum of
+
+10
+00:00:46,026 --> 00:00:50,189
+its bin points, and a slider tests what-if seat utilisation.
+
+11
+00:00:50,995 --> 00:00:55,677
+On the Splitting maul, the Head of Success fits a WoE
+
+12
+00:00:55,677 --> 00:01:01,685
+logistic regression by IRLS and publishes a new immutable scorecard.
+
+13
+00:01:02,488 --> 00:01:07,568
+Published scorecards are never overwritten; each rebuild appends a new row.
+
+14
+00:01:08,376 --> 00:01:12,916
+The Kindling list exports every intervene account with its two reason codes.
+
+15
+00:01:13,723 --> 00:01:17,636
+The Almanac tracks validation Gini, KS, Information
+
+16
+00:01:17,636 --> 00:01:21,473
+Value per feature, and Population Stability Index.
+
+17
+00:01:22,278 --> 00:01:28,788
+Woodshed lets account managers add accounts or import monthly usage via CSV.
+
+18
+00:01:29,588 --> 00:01:34,409
+Yule Log scores organisations and contracts, never individuals,
+
+19
+00:01:34,409 --> 00:01:38,388
+with every +20 points doubling implied renewal odds.
+
+20
+00:01:39,191 --> 00:01:42,119
+Replace arbitrary health scores with a scorecard
+
+21
+00:01:42,119 --> 00:01:44,071
+your team can read line by line.
